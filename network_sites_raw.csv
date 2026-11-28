@@ -1,0 +1,619 @@
+site_id,district,technology,vendor,install_date,users,traffic_gb_day,avg_signal_dbm,temperature_c,power_outages_month,backup_power,uptime_pct,fault_next_month
+RW-0576,Nyarugenge,2G,VendorC,28/04/2012,5074.0,534.6,-66.1,29.4,4,Solar,97.04,1
+RW-0349,Rubavu,3G,VendorA,07/06/2023,1439.0,575.9,-87.4,31.7,1,Solar,99.61,0
+RW-0215,Nyagatare,4G,VendorA,02/11/2022,302.0,266.5,-87.6,21.3,2,Solar,99.13,0
+RW-0598,Nyagatare,2G,VendorC,27/11/2016,378.0,60.6,-89.8,28.5,3,Solar,98.83,0
+RW-0190,Rubavu,2G,VendorA,09/07/2026,1223.0,12.2,-75.8,25.5,2,Battery,99.34,0
+RW-0197,Huye,4G,VendorB,13/05/2023,1133.0,,-94.3,19.3,5,Battery,97.39,0
+RW-0524,Kicukiro,3G,VendorB,21/06/2013,2472.0,993.1,-82.1,35.8,2,Generator,96.83,1
+RW-0348,Rusizi,4G,VendorB,20/08/2016,,950.0,-86.4,31.5,4,Solar,97.27,1
+RW-0277,Kicukiro,3G,VendorA,10/04/2014,,560.4,-85.5,33.1,1,Generator,99.5,0
+RW-0090,Musanze,4g,VendorB,10/03/2012,422.0,365.7,-84.3,27.5,4,Generator,98.41,0
+RW-0068,Nyagatare,4G,VendorC,17/09/2014,1663.0,1368.5,-93.4,29.6,6,Generator,96.77,1
+RW-0210,Kicukiro,3G,VendorA,17/03/2020,4110.0,1970.9,-76.5,32.1,0,Generator,99.72,0
+RW-0109,Kicukiro,3G,VendorB,27/10/2023,5241.0,1666.3,-74.9,30.3°C,2,Battery,99.26,0
+RW-0299,Rubavu,4G,VendorB,24/12/2015,454.0,398.9,-92.5,18.4,2,Battery,99.09,0
+RW-0304,Huye,3G,VendorB,21/12/2011,550.0,218.7,-74.3,37.4,5,Battery,96.85,1
+RW-0121,Musanze,4G,VendorB,27/05/2013,1767.0,1682.3,-91.8,20.5,5,,96.73,1
+RW-0054,Rusizi,4G,VendorB,27/06/2023,231.0,213.7,-89.3,28.2,3,Solar,98.64,0
+RW-0154,Nyagatare,3G,VendorA,01/10/2018,921.0,448.7,-84.2,22.9,2,Generator,98.97,0
+RW-0068,Nyagatare,4G,VendorC,17/09/2014,1663.0,1368.5,-93.4,29.6,6,Generator,96.77,1
+RW-0226,Musanze,4G,VendorC,23/11/2025,1725.0,1771.1,-78.4,29.3,3,No backup,99.1,0
+RW-0326,Nyarugenge,2G,VendorA,31/10/2015,1172.0,72.2,-87.3,26.5,0,Generator,98.23,1
+RW-0549,Nyarugenge,3g,VendorA,14/08/2025,3516.0,2091.1,-85.6,36.9,1,Generator,99.56,0
+RW-0433,Huye,4G,VendorA,26/08/2025,455.0,447.8,-86.7,,4,Battery,98.85,0
+RW-0545,Kicukiro,2G,VendorA,18/12/2019,1975.0,375.7,-98.8,27.3,3,Battery,99.08,0
+RW-0421,Kicukiro,3G,VendorA,21/05/2020,,1577.6,-68.8,29.4,1,Generator,99.32,0
+RW-0588,Gasabo,4g,VendorB,26/09/2013,3708.0,3018.7,-76.9,34.6,1,Solar,97.7,1
+RW-0493,Huye,4G,VendorC,14/03/2023,394.0,336.0,-86.2,33.8,2,No backup,97.71,1
+RW-0125,Nyagatare,2G,VendorC,28/03/2018,2433.0,98.9,-83.3,,3,Generator,97.22,1
+RW-0165,Kicukiro,gsm,VendorA,20/03/2015,542.0,21.0,-62.3,37.3,0,Generator,99.87,0
+RW-0066,Rusizi,2G,VendorA,20/02/2013,1171.0,118.7,-77.8,24.5,2,Generator,99.33,0
+RW-0249,Rusizi,4G,VendorB,03/01/2020,625.0,562.2,-94.2,27.6,3,Battery,99.05,0
+RW-0438,Musanze,2G,VendorA,17/08/2013,942.0,13.9,-74.9,23.6°C,6,Generator,96.82,1
+RW-0107,Rubavu,2G,VendorB,30/03/2016,633.0,8.0,-91.0,26.4,5,No backup,98.47,0
+RW-0009,Nyagatare,3G,VendorB,26/08/2019,886.0,393.0,-89.3,22.4,4,No backup,140.0,0
+RW-0351,Nyagatare,3G,VendorA,09/06/2026,2302.0,636.6,-80.3,26.2,4,No backup,97.02,1
+RW-0577,Rusizi,2G,VendorB,13/02/2014,1512.0,15.1,-89.6,26.7,7,Generator,97.99,0
+RW-0221,Rusizi,2G,VendorC,10/11/2016,1266.0,106.4,-95.3,16.8,2,Solar,98.76,0
+RW-0176,Nyagatare,3G,VendorB,11/11/2015,474.0,160.0,-90.3,17.6,5,Generator,98.45,0
+RW-0599,Nyagatare,3G,VendorC,22/05/2022,598.0,220.1,-64.2,20.4,1,Battery,99.15,0
+RW-0032,Rubavu,4G,VendorA,08/09/2025,592.0,573.4,-94.9,28.2,4,Generator,98.72,0
+RW-0587,Musanze,4G,VendorA,07/11/2022,1109.0,1000.5,-78.0,25.4°C,2,Generator,99.26,0
+RW-0538,Gasabo,4G,VendorB,15/03/2014,2210.0,2165.0,-78.9,30.8,4,Generator,98.69,0
+RW-0526,gasabo,3G,VendorC,17/02/2019,2097.0,684.0,-69.2,31.8,1,Battery,99.65,0
+RW-0279,Nyagatare,3G,VendorA,11/04/2018,3132.0,1247.4,-94.7,28.1,2,Solar,99.37,0
+RW-0140,Musanze,2G,VendorC,16/08/2020,193.0,24.4,-89.6,21.5,4,Solar,97.34,1
+RW-0076,Musanze,3G,VendorC,31/10/2021,2204.0,699.3,,32.0,6,Battery,96.72,1
+RW-0081,Kicukiro,4G,VendorA,11/04/2026,7057.0,7278.0,-75.1,23.4,0,Generator,99.65,0
+RW-0291,Nyarugenge,4G,VendorB,21/11/2016,917.0,871.8,-76.9,30.4,2,Battery,97.86,1
+RW-0067,Huye,3G,VendorB,13/07/2015,,580.1,-86.6,31.4,5,Solar,98.03,0
+RW-0329,Rubavu,3G,VendorC,29/01/2014,1225.0,547.6,-84.5,25.5,1,Solar,98.15,1
+RW-0564,Rusizi,3G,VendorA,05/08/2012,250000.0,,-84.4,24.7,4,Battery,98.88,0
+RW-0532,Huye,4G,VendorA,19/12/2020,641.0,647.4,-86.7,26.3,2,No backup,97.83,1
+RW-0012,Musanze,3G,VendorC,07/09/2014,667.0,219.1,-86.8,28.2°C,4,No backup,97.25,1
+RW-0283,Huye,4G,VendorA,21/05/2025,530.0,506.0,-75.6,25.0,4,Battery,98.73,0
+RW-0171,Nyagatare,4G,VendorA,22/10/2024,575.0,552.6,-91.0,27.6,4,Generator,97.12,1
+RW-0158,Gasabo,4G,VendorB,11/04/2020,1758.0,1549.5,-71.0,34.4,0,Battery,99.56,0
+RW-0384,Kicukiro,3G,VendorB,01/03/2021,3744.0,1583.2,-80.5,34.1,4,,97.1,1
+RW-0230,Nyagatare,4G,VendorA,02/11/2019,1282.0,1222.3,-93.5,27.2,2,Solar,96.63,1
+RW-0319,Nyagatare,4G,VendorB,25/10/2011,1262.0,998.0,-92.5,30.8,2,Battery,99.39,0
+RW-0391,Rubavu,4G,VendorC,23/05/2024,1133.0,1117.3,-83.8,28.3,2,Solar,99.29,0
+RW-0586,Nyagatare,4G,VendorA,30/01/2016,641.0,646.6,-83.5,31.0,7,Generator,95.27,1
+RW-0147,Musanze,3G,VendorC,09/10/2014,882.0,201.0,-83.9,30.0,3,Generator,98.91,0
+RW-0315,Rubavu,2G,VendorB,28/08/2014,1931.0,19.3,-81.5,25.4,3,Generator,97.61,1
+RW-0229,Huye,4G,VendorB,13/02/2012,701.0,676.3,-78.8,27.1,6,No backup,96.86,1
+RW-0594,Huye,2G,VendorC,16/09/2019,356.0,14.9,-98.4,30.5,3,Battery,97.46,1
+RW-0211,Gasabo,3g,VendorB,08/07/2019,3139.0,1363.0,-72.9,19.7,0,Generator,99.73,0
+RW-0167,Rusizi,4G,VendorA,03/12/2025,728.0,639.3,-99.5,23.9,7,Generator,97.86,0
+RW-0330,Kicukiro ,2G,VendorC,11/03/2014,1616.0,23.2,-73.2,36.4,0,Battery,99.78,0
+RW-0400,Huye,4G,VendorA,16/08/2012,283.0,216.5,-90.8,28.2,5,Generator,97.01,1
+RW-0071,Nyagatare,4G,VendorA,06/02/2017,762.0,663.2,-90.1,19.8,4,Generator,98.65,0
+RW-0287,Nyagatare,4G,VendorA,25/10/2018,1817.0,1662.2,-91.0,29.6,3,Generator,98.53,0
+RW-0411,Nyagatare,3G,VendorB,14/12/2016,705.0,309.9,-87.5,29.0,4,Battery,98.47,0
+RW-0455,Rusizi,4G,VendorB,16/09/2012,,579.7,,24.8,2,Generator,99.35,0
+RW-0399,Gasabo,4g,VendorB,31/10/2023,2440.0,2263.8,-73.7,29.9,0,Battery,98.74,0
+RW-0443,Gasabo,3g,VendorA,25/05/2017,,1684.6,-67.0,31.3,0,Battery,97.93,1
+RW-0366,Kicukiro,4G,VendorC,15/11/2019,669.0,557.9,-76.4,27.8,1,Solar,98.97,0
+RW-0495,Nyarugenge,2G,VendorA,22/06/2014,1804.0,259.1,-71.5,33.0,0,Solar,99.61,0
+RW-0275,Rusizi,2G,VendorA,22/12/2025,667.0,59.6,-86.6,33.4,1,Solar,98.35,0
+RW-0558,Gasabo,4G,VendorA,25/08/2025,2284.0,2116.0,,20.4,1,Generator,97.19,1
+RW-0252,Nyarugenge,2G,VendorC,26/11/2022,2358.0,340.6,-78.2,29.9,1,Battery,98.1,1
+RW-0442,Rusizi,3G,VendorA,16/03/2020,841.0,269.4,-84.5,35.0,5,No backup,97.1,1
+RW-0270,Gasabo,4G,VendorC,02/06/2023,1708.0,1682.7,,,0,Generator,99.81,0
+RW-0084,gasabo,3g,VendorA,23/09/2023,1576.0,556.0,-83.5,37.8°C,0,Battery,99.4,0
+RW-0164,Rusizi,3G,VendorA,06/11/2017,903.0,357.5,-85.8,20.3,5,Generator,98.35,0
+RW-0069,Rusizi,4G,VendorA,16/06/2015,1173.0,918.3,-83.1,31.1,3,Battery,97.56,1
+RW-0531,Nyagatare,4G,VendorA,15/09/2021,962.0,897.2,-100.9,23.7,5,,98.42,0
+RW-0508,Kicukiro,3G,VendorB,16/09/2015,5636.0,2838.0,-76.9,30.9,1,Battery,98.98,0
+RW-0193,Musanze,3G,VendorC,10/07/2020,1359.0,470.3,-77.6,27.5,4,Generator,98.84,0
+RW-0559,Kicukiro,4g,VendorB,04/07/2019,4217.0,3698.0,-77.3,35.1,4,,96.84,1
+RW-0555,Musanze,4g,VendorA,17/10/2011,543.0,483.2,-93.9,30.2,5,Generator,96.67,1
+RW-0139,Kicukiro ,4G,VendorB,09/01/2021,3444.0,3014.2,-86.3,32.0,1,Battery,99.27,0
+RW-0342,Musanze,4G,VendorA,15/03/2020,1355.0,1416.3,-89.8,30.7,4,Battery,98.53,0
+RW-0274,Kicukiro,LTE,VendorB,16/11/2022,2153.0,1854.1,-85.7,31.1,2,No backup,99.02,0
+RW-0232,Nyarugenge,2G,VendorA,19/02/2025,3409.0,34.1,-66.6,32.1,2,Battery,98.97,0
+RW-0412,Rubavu,2G,VendorB,17/06/2025,1009.0,10.1,-89.1,26.0,3,Battery,99.11,0
+RW-0272,Gasabo,4G,VendorB,03/06/2012,1606.0,1485.6,-73.6,27.0,2,Solar,99.3,0
+RW-0301,Huye,4G,VendorA,11/10/2012,690.0,578.2,-83.0,25.3,1,Battery,98.13,1
+RW-0004,Nyagatare,2G,VendorC,01/06/2022,1041.0,117.8,-94.3,26.6,2,Generator,99.29,0
+RW-0499,gasabo,4G,VendorC,07/12/2011,2285.0,2050.7,-74.0,33.3,0,Solar,98.3,1
+RW-0338,Musanze,3G,VendorC,19/08/2014,547.0,302.3,-94.0,29.0°C,2,Generator,99.07,0
+RW-0507,Rusizi,3G,VendorC,27/07/2016,2249.0,510.0,-98.7,29.0,1,Solar,97.48,1
+RW-0261,Rubavu,4g,VendorA,22/03/2026,855.0,749.9,-88.0,24.2,5,Battery,98.56,0
+RW-0181,Nyagatare,3G,VendorB,27/07/2023,628.0,251.9,-88.5,22.6,0,Battery,99.88,0
+RW-0346,Nyagatare,3G,VendorA,15/08/2021,531.0,275.1,-99.3,24.7,3,Generator,98.54,0
+RW-0437,Gasabo,4G,VendorB,24/02/2012,4191.0,3374.2,-64.5,34.8,1,Generator,99.42,0
+RW-0387,Rusizi,4g,VendorA,01/03/2012,1171.0,857.0,-85.9,33.2,1,Generator,99.47,0
+RW-0561,Nyarugenge,4G,VendorB,01/11/2021,1166.0,1132.2,-88.8,-40.0,0,Generator,99.54,0
+RW-0431,Musanze,3G,VendorC,22/04/2024,355.0,115.9,,18.4,7,Battery,96.59,1
+RW-0398,Nyagatare,3G,VendorA,03/04/2021,767.0,297.1,-87.8,26.1,3,Solar,96.87,1
+RW-0170,Rubavu,4G,VendorA,10/10/2012,515.0,417.7,-100.2,19.6,4,No backup,98.62,0
+RW-0589,Rusizi,2G,VendorB,11/05/2023,1606.0,16.1,-80.1,28.8,2,Battery,99.37,0
+RW-0364,Musanze,4G,VendorA,19/03/2021,917.0,937.6,-98.6,24.2,5,Generator,97.8,0
+RW-0255,gasabo,2G,VendorB,15/05/2024,1196.0,41.8,-65.3,35.2,0,No backup,98.1,1
+RW-0550,Kicukiro,4G,VendorC,10/04/2021,3377.0,3157.9,-72.3,36.1,0,Generator,99.85,0
+RW-0337,Nyagatare,2G,VendorB,30/04/2020,447.0,25.5,-97.6,27.0,3,Generator,99.14,0
+RW-0573,Rubavu,3G,VendorC,15/10/2023,189.0,56.9,-90.3,27.8,2,Battery,97.71,1
+RW-0407,Kicukiro,4G,VendorA,03/05/2015,2769.0,2323.1,-82.1,28.1,1,Generator,99.0,0
+RW-0073,Gasabo,2G,VendorA,17/04/2023,258.0,49.7,-67.4,36.3,3,Generator,99.07,0
+RW-0582,Rubavu,2G,VendorB,06/12/2025,584.0,5.8,-97.7,27.9,4,Generator,98.8,0
+RW-0515,Kicukiro,3G,VendorB,20/08/2023,2212.0,1159.7,-96.5,32.3,2,No backup,99.35,0
+RW-0560,Rusizi,3G,VendorC,05/12/2015,1128.0,397.8,-82.7,25.6,1,Generator,98.0,1
+RW-0453,Nyagatare,3g,VendorB,04/09/2016,442.0,,-85.7,32.0,5,,97.12,1
+RW-0015,Nyagatare,4G,VendorA,16/05/2021,2046.0,1659.9,-92.9,27.0°C,3,Generator,98.82,0
+RW-0456,Huye,4G,VendorC,15/07/2016,1640.0,1610.5,-87.3,27.1,2,Battery,97.1,1
+RW-0476,Huye,3g,VendorA,04/11/2023,965.0,321.1,-93.5,18.7,3,Generator,99.01,0
+RW-0418,Nyagatare,4G,VendorA,11/03/2019,1055.0,948.5,-87.7,16.7,2,Generator,99.16,0
+RW-0276,Rusizi,2G,VendorA,12/06/2013,446.0,101.6,-99.0,21.0,2,Generator,97.83,1
+RW-0227,Musanze,3G,VendorB,29/04/2018,711.0,375.5,-90.9,21.0,1,Battery,99.4,0
+RW-0569,Huye,2G,VendorA,07/08/2019,749.0,76.6,-87.7,23.1,2,Solar,99.31,0
+RW-0553,Gasabo,4g,VendorA,08/05/2015,1845.0,1653.5,-86.5,33.9,1,Battery,99.27,0
+RW-0570,gasabo,4G,VendorC,11/08/2018,1323.0,1192.1,-72.2,28.5,1,Solar,99.56,0
+RW-0357,Gasabo,2G,VendorA,19/01/2023,4421.0,268.4,-72.0,31.3,1,Solar,99.38,0
+RW-0100,Rusizi,3G,VendorC,27/02/2013,690.0,266.2,-96.7,27.7,3,Generator,99.05,0
+RW-0026,Kicukiro,4G,VendorB,30/05/2022,2470.0,2623.0,-67.2,31.8,2,Generator,99.16,0
+RW-0451,Musanze,3G,VendorA,29/10/2025,965.0,352.3,-91.4,22.6,5,Solar,97.1,1
+RW-0491,Musanze,3g,VendorB,13/05/2026,844.0,352.0,,29.1,3,No backup,96.6,1
+RW-0016,Rubavu,3G,VendorA,07/02/2024,902.0,400.7,-76.3,22.9,4,Generator,98.12,0
+RW-0159,Nyarugenge,2G,VendorA,11/08/2018,709.0,17.8,-77.1,32.5,1,Generator,99.63,0
+RW-0341,Nyarugenge,3G,VendorA,17/02/2014,5270.0,1788.1,-74.0,32.4,1,Generator,99.49,0
+RW-0204,Kicukiro,4G,VendorC,09/03/2017,1915.0,1489.8,-74.7,30.2,0,Battery,99.41,0
+RW-0497,Nyarugenge,4G,VendorB,31/03/2012,867.0,882.1,-83.1,29.1,0,Solar,97.81,1
+RW-0281,Rusizi,3G,VendorC,16/04/2016,1342.0,677.0,-92.6,29.8,2,Battery,97.81,1
+RW-0590,Nyagatare,3G,VendorB,26/10/2018,1345.0,509.3,-81.9,19.1,3,Solar,99.08,0
+RW-0118,Kicukiro ,4G,VendorB,17/09/2016,5444.0,4849.1,-67.1,39.1,1,Generator,98.11,1
+RW-0160,Gasabo,2G,VendorA,23/07/2025,1176.0,11.8,-73.4,27.5,0,Generator,99.75,0
+RW-0192,Musanze,4G,VendorA,18/08/2020,2334.0,1821.0,-85.9,25.8,3,Solar,99.04,0
+RW-0308,Kicukiro,3G,VendorA,27/10/2014,2622.0,1106.6,-79.5,33.1,0,Solar,99.89,0
+RW-0225,Kicukiro ,4G,VendorC,18/03/2016,2798.0,2439.1,-80.1,28.9,0,Generator,99.84,0
+RW-0113,Nyagatare,3G,VendorA,30/09/2023,2779.0,1136.3,-92.1,,4,Battery,98.78,0
+RW-0327,Musanze,2G,VendorA,13/04/2013,1815.0,34.7,-82.2,,2,Generator,98.97,0
+RW-0363,Nyagatare,3G,VendorB,25/02/2026,403.0,164.7,-75.0,27.6,4,Generator,98.69,0
+RW-0019,Rubavu,3G,VendorA,14/01/2022,1524.0,549.5,-88.1,24.3,2,Generator,99.21,0
+RW-0007,Rusizi,4G,VendorA,01/11/2025,979.0,827.2,-91.8,25.7,5,No backup,98.61,0
+RW-0212,Kicukiro,3G,VendorC,01/05/2023,2661.0,453.3,-83.7,29.5,0,Generator,99.84,0
+RW-0454,Nyagatare,4G,VendorA,04/07/2025,403.0,360.1,-86.9,27.4,1,Generator,99.5,0
+RW-0064,Rusizi,4G,VendorA,06/07/2025,451.0,469.4,-100.2,25.5,4,Generator,98.25,0
+RW-0041,Musanze,2G,VendorA,28/09/2019,596.0,56.5,-97.0,21.7,4,Battery,98.76,0
+RW-0292,Rusizi,4g,VendorA,07/03/2016,1480.0,1354.1,-94.6,22.7,3,Generator,97.48,1
+RW-0480,Musanze,3G,VendorA,13/06/2014,130.0,66.8,-91.5,25.6,3,Battery,99.0,0
+RW-0238,Gasabo,4G,VendorA,11/11/2018,2964.0,2437.1,-69.0,30.3,3,Generator,99.13,0
+RW-0240,Huye,4G,VendorA,05/11/2015,643.0,501.0,-93.5,33.1,3,Battery,99.12,0
+RW-0447,Gasabo,2G,VendorA,30/09/2019,1095.0,,-70.4,33.1,0,Battery,99.74,0
+RW-0408,Gasabo,3G,VendorC,27/04/2022,1930.0,635.4,-80.4,39.8,1,Battery,99.45,0
+RW-0048,Nyarugenge,3G,VendorB,01/01/2017,,1863.3,-68.0,31.2,1,Generator,99.44,0
+RW-0065,Rubavu,3G,VendorA,25/01/2020,706.0,292.9,-75.9,28.8,5,Generator,97.49,0
+RW-0290,Rubavu,3G,VendorB,22/10/2016,577.0,264.3,-82.5,27.6,3,Generator,97.49,1
+RW-0056,Nyagatare,3G,VendorB,02/11/2012,366.0,171.6,-74.0,28.6,2,Generator,97.82,1
+RW-0312,Rubavu,4G,VendorB,18/06/2020,592.0,531.6,-91.5,31.6,2,No backup,99.3,0
+RW-0254,Nyagatare,3g,VendorB,29/03/2019,199.0,65.1,-100.7,31.8,2,Solar,98.86,0
+RW-0525,Rubavu,3G,VendorA,16/05/2013,623.0,234.0,-92.4,27.3,0,No backup,98.19,1
+RW-0063,gasabo,LTE,VendorA,22/11/2015,1972.0,1609.2,-70.9,28.3,0,Solar,99.8,0
+RW-0262,Huye,4G,VendorC,28/06/2015,489.0,398.2,-92.3,27.0,3,No backup,97.59,1
+RW-0148,Nyarugenge,3G,VendorB,09/05/2013,1638.0,715.8,-82.3,27.5,0,Generator,99.65,0
+RW-0385,Kicukiro,4G,VendorA,16/10/2021,2173.0,2098.0,-73.3,27.2,0,Battery,99.87,0
+RW-0134,Huye,4G,VendorB,31/12/2022,831.0,741.7,-94.9,24.9,3,Generator,99.15,0
+RW-0104,Rubavu,3G,VendorA,02/12/2016,,71.0,-81.1,22.7,1,Generator,98.07,1
+RW-0025,Rubavu,2G,VendorB,15/01/2013,251.0,6.1,-78.6,27.0,4,Battery,97.38,1
+RW-0195,Gasabo,gsm,VendorC,19/12/2015,1827.0,232.3,-72.7,32.8,1,Generator,99.34,0
+RW-0512,Kicukiro,4G,VendorB,17/01/2014,3801.0,3219.1,-69.2,32.3,3,Battery,98.39,0
+RW-0541,Rubavu,3G,VendorC,10/12/2013,1334.0,,-92.4,28.7,2,No backup,97.73,1
+RW-0356,Huye,4G,VendorC,20/12/2021,1278.0,1095.6,-89.8,21.5,4,Generator,98.84,0
+RW-0354,Musanze,4G,VendorB,05/07/2012,1210.0,980.6,,33.9,6,Solar,97.74,0
+RW-0239,Nyagatare,3G,VendorA,24/11/2022,1006.0,381.1,-93.6,29.7,2,Solar,99.33,0
+RW-0375,Musanze,3G,VendorA,07/02/2023,843.0,346.5,-88.3,23.1,9,Generator,97.19,0
+RW-0325,Huye,LTE,VendorB,05/08/2024,1529.0,1388.6,-90.7,32.8,4,Solar,98.51,0
+RW-0217,Rubavu,3G,VendorA,25/11/2024,,393.2,-80.9,,1,Solar,98.89,0
+RW-0135,Musanze,4G,VendorA,03/06/2017,546.0,493.8,-87.5,32.5,5,Battery,96.84,1
+RW-0289,Nyagatare,3G,VendorA,07/07/2022,888.0,349.2,-90.3,24.0,2,Generator,98.87,0
+RW-0350,Gasabo,gsm,VendorA,12/03/2024,1495.0,274.4,-76.7,30.7,0,Solar,99.42,0
+RW-0300,Nyagatare,gsm,VendorA,22/10/2023,201.0,7.3,-87.8,26.8,2,Battery,98.72,0
+RW-0189,Kicukiro,3G,VendorB,18/10/2015,2870.0,1424.1,-75.6,,2,Battery,99.33,0
+RW-0465,Rubavu,4G,VendorC,07/02/2018,727.0,620.1,-88.7,33.1,6,Generator,96.55,1
+RW-0155,Rusizi,LTE,VendorA,06/02/2023,430.0,,-90.0,29.0,4,No backup,97.38,1
+RW-0043,Gasabo,2G,VendorA,03/05/2012,2408.0,,-74.0,29.3,1,Generator,97.71,1
+RW-0380,Nyarugenge,LTE,VendorA,21/02/2013,4861.0,4440.7,-84.7,30.0,1,Generator,98.82,0
+RW-0046,Rubavu,2G,VendorA,02/04/2013,1333.0,16.8,-87.2,22.6,6,Battery,96.26,1
+RW-0496,Kicukiro,3G,VendorB,18/09/2012,3047.0,1712.7,-80.9,95.0,1,Battery,97.56,1
+RW-0143,Gasabo,4G,VendorC,03/11/2025,3929.0,3413.8,-62.0,32.3,2,Generator,99.27,0
+RW-0490,Huye,4G,VendorA,06/09/2012,1133.0,1056.1,-83.8,30.1,4,Battery,97.32,1
+RW-0271,Nyagatare,3g,VendorB,10/03/2022,1776.0,734.5,-72.7,23.1,3,Battery,98.91,0
+RW-0129,Kicukiro,3G,VendorC,10/08/2021,891.0,395.1,-73.1,36.6,2,Battery,98.79,0
+RW-0161,Rusizi,3G,VendorB,01/02/2016,1227.0,294.6,-96.0,26.5,4,Solar,96.96,1
+RW-0355,Nyagatare,4G,VendorA,25/08/2013,248.0,238.6,-92.5,20.4,7,Solar,97.91,0
+RW-0124,Huye,3G,VendorB,15/04/2018,706.0,356.8,-88.9,21.7,3,Battery,97.38,1
+RW-0263,Huye,3G,VendorA,06/02/2024,462.0,114.6,-87.8,37.5,2,Generator,99.19,0
+RW-0169,Rusizi,3G,VendorA,03/02/2023,538.0,155.7,-86.8,22.9,4,Solar,98.72,0
+RW-0339,Rubavu,2G,VendorB,21/07/2018,1200.0,172.3,-94.2,22.6°C,2,Battery,99.4,0
+RW-0101,Kicukiro,3G,VendorB,06/09/2024,4706.0,1594.8,,25.1,0,Generator,99.83,0
+RW-0248,Nyarugenge,3G,VendorA,21/07/2024,3656.0,889.6,-70.8,28.2,0,Battery,99.86,0
+RW-0103,Kicukiro ,2G,VendorA,07/08/2019,531.0,39.5,-86.6,29.1,1,No backup,99.01,0
+RW-0106,Rusizi,3G,VendorA,26/02/2020,1075.0,333.0,-79.4,23.8,0,Battery,99.83,0
+RW-0530,Musanze,4G,VendorB,24/09/2013,552.0,522.9,-88.5,28.3,3,Generator,98.61,0
+RW-0214,Nyarugenge,3G,VendorA,18/05/2024,5766.0,2615.3,-83.0,31.1,0,Generator,98.8,0
+RW-0574,Rusizi,3G,VendorC,15/11/2025,512.0,238.9,-95.6,26.7,1,Generator,98.09,1
+RW-0269,Huye,3G,VendorA,17/07/2020,450.0,161.9,,23.0,1,Solar,99.12,0
+RW-0473,Gasabo,3G,VendorC,30/11/2023,180000.0,1495.6,-87.8,,1,Solar,99.32,0
+RW-0458,Musanze,3G,VendorB,15/02/2025,1164.0,415.4,-90.5,22.3,4,Generator,98.85,0
+RW-0529,Gasabo,4G,VendorB,11/06/2015,3659.0,3485.5,-78.0,26.2,1,Solar,97.65,1
+RW-0237,Gasabo,3G,VendorA,25/09/2025,3264.0,,,33.6,2,No backup,98.98,0
+RW-0546,Nyagatare,3G,VendorB,05/12/2018,1356.0,207.7,-94.1,31.3,4,Solar,98.71,0
+RW-0483,Rubavu,4G,VendorB,10/07/2019,863.0,841.7,-94.0,22.0,1,Generator,99.56,0
+RW-0047,Musanze,4G,VendorA,21/03/2021,2197.0,2063.0,-87.6,21.1,2,Solar,98.89,0
+RW-0452,Gasabo,4G,VendorB,17/04/2021,5071.0,4153.6,-80.2,30.5,1,Battery,99.54,0
+RW-0373,Nyagatare,3G,VendorC,23/02/2017,644.0,333.2,-90.7,29.9°C,6,No backup,96.58,1
+RW-0089,Rubavu,4G,VendorA,08/12/2013,1348.0,1311.8,-101.3,23.4,3,No backup,99.03,0
+RW-0130,Nyarugenge,3G,VendorC,24/03/2015,406.0,161.6,-76.8,25.7,1,Generator,99.57,0
+RW-0014,Rusizi,4G,VendorC,07/03/2017,,613.7,-101.4,28.3°C,3,,97.49,1
+RW-0360,Nyagatare,3G,VendorA,05/02/2025,750.0,282.7,-86.0,34.2,1,Generator,99.64,0
+RW-0185,Gasabo,2G,VendorA,16/10/2024,2170.0,115.7,-76.0,35.3,1,Generator,99.59,0
+RW-0501,Rusizi,2G,VendorA,30/04/2025,1786.0,17.9,-88.9,27.7°C,1,Generator,99.5,0
+RW-0093,Kicukiro,4G,VendorC,12/03/2019,2203.0,2189.0,-72.1,32.0,0,,99.81,0
+RW-0347,Huye,3G,VendorC,21/07/2019,-30.0,32.3,-83.0,22.5,2,Battery,98.73,0
+RW-0213,Nyarugenge,3G,VendorC,06/09/2016,693.0,330.4,-69.1,30.3,3,Generator,98.94,0
+RW-0340,Huye,4G,VendorB,20/09/2025,167.0,128.4,-87.6,25.0,1,Battery,99.29,0
+RW-0313,Musanze,4G,VendorA,11/02/2018,190.0,186.4,-85.0,25.9,5,,97.13,1
+RW-0396,Musanze,4G,VendorB,03/03/2019,1235.0,1243.3,-79.0,22.2,1,Solar,99.41,0
+RW-0584,Musanze,4G,VendorA,02/01/2016,1357.0,976.3,-81.2,28.4,4,Solar,98.32,0
+RW-0002,Gasabo,4G,VendorA,20/11/2017,1088.0,993.3,-82.2,26.9,3,Solar,98.07,0
+RW-0414,Rubavu,gsm,VendorA,28/06/2014,959.0,86.5,-98.4,27.7,0,Generator,99.02,0
+RW-0196,Gasabo,2G,VendorA,11/09/2023,2748.0,27.5,-78.8,,0,No backup,99.88,0
+RW-0345,Nyarugenge,4G,VendorA,23/08/2016,2164.0,2056.8,-76.1,32.9,0,Battery,98.16,1
+RW-0062,Musanze,4G,VendorB,20/01/2018,599.0,590.8,-88.4,24.6,7,No backup,96.62,1
+RW-0077,Huye,3G,VendorA,22/12/2025,612.0,278.2,-89.1,24.2,1,Battery,98.76,0
+RW-0450,Nyarugenge,4G,VendorB,13/09/2022,6968.0,6129.3,-77.2,32.3,3,Battery,98.96,0
+RW-0114,Nyagatare,3G,VendorB,06/07/2024,574.0,244.9,,28.7,1,Battery,99.61,0
+RW-0302,Musanze,LTE,VendorA,03/03/2014,2267.0,2173.5,-82.0,23.0,4,Generator,98.88,0
+RW-0439,Rusizi,gsm,VendorA,16/06/2022,640.0,6.4,-87.1,29.7,1,Battery,99.55,0
+RW-0320,Rusizi,2G,VendorC,01/04/2012,893.0,134.9,-76.3,28.0,1,Generator,97.49,1
+RW-0293,Musanze,LTE,VendorA,09/12/2025,246.0,199.8,-89.0,20.9,3,Generator,98.3,0
+RW-0086,Nyagatare,4G,VendorA,26/02/2024,1352.0,1393.6,-84.6,,2,Battery,99.13,0
+RW-0034,Nyarugenge,4G,VendorC,05/11/2017,1940.0,1729.9,-78.4,26.8,2,Generator,98.38,0
+RW-0369,Musanze,4G,VendorA,05/02/2022,849.0,744.2,-90.7,21.7,5,No backup,98.12,0
+RW-0105,Musanze,3g,VendorC,14/03/2026,1103.0,448.6,-79.9,26.1,0,Solar,99.72,0
+RW-0203,Nyagatare,LTE,VendorB,02/08/2023,662.0,652.0,-92.8,21.1,4,Generator,98.13,0
+RW-0268,Huye,3G,VendorA,11/09/2018,505.0,220.3,-89.9,,5,Generator,96.84,1
+RW-0145,Kicukiro,4G,VendorA,07/04/2026,3412.0,,-82.8,27.0,0,No backup,99.5,0
+RW-0207,Nyagatare,3G,VendorB,31/05/2014,2643.0,825.3,-84.7,,2,No backup,97.81,1
+RW-0580,Nyagatare,3G,VendorC,28/11/2012,,543.0,-93.6,18.0,1,No backup,97.83,1
+RW-0094,Nyarugenge,4G,VendorA,23/10/2018,3535.0,3520.0,-79.0,29.0,0,Generator,99.64,0
+RW-0517,Nyagatare,4G,VendorC,20/05/2021,1529.0,1376.2,-97.5,22.1,4,Generator,97.26,1
+RW-0153,Musanze,4G,VendorB,14/01/2025,1064.0,985.0,-74.2,26.5,3,Generator,97.62,1
+RW-0083,Rubavu,4G,VendorA,31/12/2014,1985.0,1790.8,-87.4,,1,Battery,97.85,1
+RW-0088,Nyarugenge,4G,VendorC,18/10/2015,3800.0,3216.8,,36.1,0,Generator,99.76,0
+RW-0266,Kicukiro,3G,VendorA,21/10/2016,,2428.8,-69.0,31.9,1,No backup,97.61,1
+RW-0142,Gasabo,3G,VendorB,23/07/2014,1805.0,797.6,-80.4,33.8°C,1,Generator,99.48,0
+RW-0358,Kicukiro,2G,VendorA,01/05/2018,3680.0,138.2,-79.0,28.4,0,Generator,99.81,0
+RW-0257,Kicukiro,2G,VendorA,16/11/2012,2663.0,149.3,-76.8,32.3,2,Battery,97.8,1
+RW-0402,Rusizi,4G,,25/03/2015,631.0,516.3,-91.8,,2,Battery,99.24,0
+RW-0521,Kicukiro ,LTE,VendorC,08/06/2019,577.0,503.7,-71.9,29.9,0,Battery,99.79,0
+RW-0051,Nyarugenge,3G,VendorC,24/12/2017,1127.0,573.9,-73.7,,3,No backup,97.4,1
+RW-0040,Rusizi,2G,,04/12/2017,1612.0,162.1,-85.3,26.3°C,2,Battery,98.46,0
+RW-0222,Nyagatare,2G,VendorC,21/05/2015,659.0,122.3,-78.1,21.9,1,Battery,99.01,0
+RW-0038,Nyarugenge,3G,VendorB,08/11/2017,7020.0,2670.5,-62.7,26.0,2,Battery,97.81,1
+RW-0220,Nyarugenge,4G,VendorA,21/02/2026,3521.0,,-77.6,,4,Solar,98.72,0
+RW-0085,Musanze,3G,VendorA,13/05/2020,2410.0,687.5,-97.2,25.5,1,Generator,99.29,0
+RW-0231,Gasabo,2G,VendorB,28/10/2022,740.0,97.9,-71.2,31.0,1,Solar,99.06,0
+RW-0035,Nyagatare,3G,VendorB,02/01/2020,1724.0,853.6,-78.4,25.4,7,Battery,96.13,1
+RW-0245,Gasabo,4g,VendorA,12/02/2023,966.0,933.2,-78.0,22.6,2,Battery,99.38,0
+RW-0201,Gasabo,2G,VendorA,03/06/2012,519.0,5.2,,35.8,1,Generator,99.52,0
+RW-0566,Rusizi,3G,VendorC,15/02/2015,1378.0,533.2,-97.1,28.1,4,Generator,98.74,0
+RW-0382,Musanze,3G,VendorA,08/04/2022,1007.0,376.3,-90.6,,4,Generator,98.63,0
+RW-0307,Musanze,3G,VendorA,31/05/2024,640.0,167.5,-85.9,28.1,7,Battery,97.95,0
+RW-0548,HUYE,2G,VendorA,14/12/2014,1295.0,89.4,-86.4,,6,Battery,96.56,1
+RW-0377,Kicukiro,3G,VendorB,19/01/2026,1164.0,422.8,-71.9,,1,Generator,99.45,0
+RW-0163,Nyarugenge,4G,VendorA,16/10/2017,1781.0,1499.8,-67.6,33.0,1,No backup,99.47,0
+RW-0481,Rusizi,4G,VendorC,29/01/2014,912.0,732.8,-98.9,29.7°C,1,Solar,98.02,1
+RW-0318,Nyarugenge,4G,VendorB,28/06/2022,1914.0,1803.4,-68.3,40.3,0,Battery,99.83,0
+RW-0311,Rusizi,4g,VendorC,10/10/2019,1219.0,1058.0,,31.0,3,Battery,98.92,0
+RW-0591,Nyagatare,3G,VendorA,20/05/2019,458.0,243.8,-88.7,24.0,4,Generator,98.6,0
+RW-0554,Nyagatare,4G,VendorA,26/12/2023,748.0,680.0,-80.3,22.6,3,Solar,99.1,0
+RW-0448,Gasabo,3G,VendorA,05/08/2016,2242.0,921.4,-71.1,32.0,3,Generator,99.14,0
+RW-0151,Rusizi,2G,VendorA,23/04/2021,648.0,67.0,-80.4,22.1,4,Generator,98.89,0
+RW-0044,Rubavu,4G,VendorB,29/07/2017,534.0,495.8,-85.1,23.8,2,Battery,99.23,0
+RW-0173,Nyarugenge,4G,VendorA,12/03/2022,2136.0,2189.6,-73.0,31.1,0,Solar,99.6,0
+RW-0198,Rubavu,4G,VendorB,21/02/2026,1106.0,944.0,-84.7,28.3,2,Generator,98.71,0
+RW-0580,Nyagatare,3G,VendorC,28/11/2012,,543.0,-93.6,18.0,1,No backup,97.83,1
+RW-0206,Nyarugenge,4G,VendorC,08/09/2012,826.0,881.8,-66.0,28.9,2,Solar,97.72,1
+RW-0498,HUYE,4G,VendorC,06/11/2014,1465.0,1486.0,-89.3,29.3,2,Generator,97.82,1
+RW-0581,Nyarugenge,LTE,VendorA,03/11/2023,4058.0,3444.2,-81.4,33.9,1,Battery,97.91,1
+RW-0568,Nyagatare,4G,VendorA,26/09/2023,1155.0,991.2,-96.2,28.1,7,Battery,97.03,0
+RW-0141,Huye,2G,VendorA,16/12/2021,628.0,82.5,-93.2,24.1,7,Generator,96.32,1
+RW-0080,Rusizi,4G,VendorA,15/07/2026,1108.0,781.2,-93.3,29.9,3,Solar,98.71,0
+RW-0406,Musanze,2G,VendorA,01/10/2026,964.0,9.6,-97.4,30.5,2,Solar,98.99,0
+RW-0533,Rubavu,2G,VendorB,12/12/2013,816.0,8.2,-91.6,,2,Battery,97.84,1
+RW-0097,Gasabo,4G,VendorC,20/08/2017,3572.0,3320.3,-84.0,26.8,1,Battery,97.84,1
+RW-0258,Kicukiro,4G,VendorC,19/08/2012,940.0,804.2,-73.4,25.0,2,Solar,98.32,0
+RW-0317,Kicukiro,2G,VendorA,23/09/2017,2806.0,28.1,-76.8,32.0,1,Solar,99.23,0
+RW-0242,Rubavu,4G,VendorA,11/02/2019,1603.0,1444.0,-85.8,32.7,2,Battery,99.08,0
+RW-0468,Nyagatare,2G,VendorB,31/07/2013,781.0,127.8,-91.2,25.1,3,Generator,99.06,0
+RW-0233,Musanze,2G,VendorC,28/06/2023,1208.0,12.1,-98.9,120.0,1,Generator,99.62,0
+RW-0267,Rusizi,3G,VendorB,17/03/2022,1361.0,326.6,-79.8,26.2,1,Battery,99.62,0
+RW-0540,Nyarugenge,4G,,30/11/2023,2812.0,2951.6,-65.3,30.5,0,Battery,99.68,0
+RW-0098,HUYE,2G,VendorB,03/01/2022,936.0,,-87.8,27.9,6,Generator,98.23,0
+RW-0061,Nyagatare,4G,VendorA,01/08/2015,1318.0,1215.5,-82.2,25.1,2,Solar,99.36,0
+RW-0194,Gasabo,2G,VendorB,27/12/2020,5875.0,,-67.2,,1,Solar,99.51,0
+RW-0013,Rusizi,2G,VendorC,13/03/2018,1147.0,60.6,-86.9,24.8,3,No backup,97.48,1
+RW-0505,Nyagatare,LTE,,21/02/2016,1324.0,1127.7,-78.9,16.5,1,Battery,99.49,0
+RW-0288,Kicukiro,4G,VendorA,08/09/2026,1867.0,1481.7,-72.8,26.8,2,Battery,98.61,0
+RW-0145,Kicukiro,4G,VendorA,07/04/2026,3412.0,,-82.8,27.0,0,No backup,99.5,0
+RW-0321,Nyarugenge,3G,VendorA,16/07/2022,3387.0,,-71.6,28.6,1,Generator,99.65,0
+RW-0022,Nyagatare,4G,VendorA,17/10/2019,700.0,676.6,-86.4,22.7,7,Generator,97.93,0
+RW-0542,Huye,4g,VendorB,28/10/2018,473.0,455.0,-81.7,31.8,3,Solar,98.98,0
+RW-0539,Huye,3g,VendorA,12/03/2014,215.0,89.7,-82.8,30.0,1,Battery,99.5,0
+RW-0174,Rusizi,4G,VendorB,17/01/2022,593.0,545.2,-88.0,29.6,2,Battery,99.04,0
+RW-0039,Musanze,4G,VendorA,04/05/2019,336.0,311.5,-84.5,33.2,2,Battery,99.35,0
+RW-0426,Nyagatare,4G,VendorA,26/04/2013,529.0,556.6,-75.1,32.4,2,Solar,97.81,1
+RW-0434,Nyarugenge,3G,VendorC,03/07/2024,6147.0,2471.8,-68.9,32.3,6,Generator,95.94,1
+RW-0273,Rubavu,3G,VendorB,17/12/2011,979.0,393.5,-97.1,28.1,7,Solar,96.61,1
+RW-0585,Huye,4G,VendorA,18/02/2024,427.0,,-77.7,31.9,4,Battery,98.57,0
+RW-0403,Musanze,4G,VendorC,20/07/2016,393.0,380.1,-76.1,20.9,3,No backup,98.81,0
+RW-0379,Rusizi,3G,VendorC,20/12/2024,1551.0,,-103.2,27.4,2,Solar,98.87,0
+RW-0430,Nyagatare,2G,VendorB,29/08/2015,538.0,5.4,-90.4,23.9,3,Solar,99.05,0
+RW-0246,Kicukiro,4G,VendorA,16/11/2011,2052.0,1853.1,-79.2,35.4,0,Generator,99.72,0
+RW-0475,Nyarugenge,3G,VendorA,06/08/2014,4674.0,2198.7,-70.7,36.5,3,Generator,97.58,1
+RW-0330,Kicukiro ,2G,VendorC,11/03/2014,1616.0,23.2,-73.2,36.4,0,Battery,99.78,0
+RW-0095,Kicukiro,3G,,08/08/2013,8161.0,3014.0,-74.7,37.3,1,Generator,98.05,1
+RW-0518,Kicukiro,2G,VendorC,29/07/2013,871.0,8.7,-75.9,18.9,0,Battery,99.62,0
+RW-0303,Kicukiro,4G,VendorA,12/04/2018,888.0,642.1,-74.0,23.1,2,Generator,98.33,0
+RW-0405,Kicukiro,4g,VendorA,21/03/2017,2331.0,1915.3,-86.2,30.8,1,Generator,99.12,0
+RW-0425,Gasabo,3G,VendorB,02/09/2018,1443.0,557.8,-82.4,25.7,1,Battery,99.57,0
+RW-0459,Musanze,2G,VendorB,30/10/2019,,35.8,-87.4,27.0,2,Battery,97.47,1
+RW-0131,Musanze,3G,VendorA,07/11/2013,400.0,171.9,-91.2,19.4,0,No backup,99.73,0
+RW-0072,Gasabo,4G,VendorB,01/04/2017,1690.0,1391.8,-72.1,35.9,2,Battery,96.99,1
+RW-0187,Gasabo,gsm,VendorA,11/01/2017,2448.0,437.0,-87.8,30.1,2,Solar,99.34,0
+RW-0393,Rubavu,4g,VendorA,29/11/2023,532.0,440.4,-96.3,30.0,3,Generator,99.08,0
+RW-0486,Rubavu,3G,VendorB,12/02/2013,352.0,106.8,-88.3,26.7,2,Battery,97.11,1
+RW-0429,Rubavu,4G,VendorA,21/08/2022,838.0,703.0,-83.0,18.9,4,Battery,98.77,0
+RW-0168,Gasabo,3G,VendorB,04/09/2016,2927.0,1226.7,-84.5,33.7,1,,97.56,1
+RW-0343,Rubavu,4G,VendorA,23/04/2012,1080.0,981.3,-95.0,27.4,0,Generator,99.39,0
+RW-0216,Rubavu,3G,VendorA,23/12/2018,1302.0,251.7,-74.5,25.9,2,Battery,99.05,0
+RW-0111,Nyarugenge,4G,VendorC,28/01/2014,5887.0,4955.5,-79.9,32.3,1,Solar,99.51,0
+RW-0138,Kicukiro,2G,VendorB,25/01/2015,2094.0,20.9,-66.5,25.1,0,Generator,99.76,0
+RW-0017,Gasabo,2G,VendorA,25/06/2023,908.0,114.8,-74.3,24.3,0,Battery,99.88,0
+RW-0381,Rubavu,3G,VendorC,19/03/2023,2017.0,802.5,-90.6,24.4,3,Battery,98.03,0
+RW-0441,Rusizi,2G,VendorA,09/06/2014,1547.0,15.5,-94.9,27.7,5,Battery,96.94,1
+RW-0435,Rusizi,3G,VendorB,01/06/2013,672.0,229.4,-90.2,26.6°C,5,Generator,97.14,1
+RW-0445,HUYE,4G,VendorB,26/04/2019,1182.0,1006.8,-94.4,29.5,2,Generator,98.89,0
+RW-0092,Rusizi,2G,VendorA,28/02/2022,803.0,8.0,-97.4,23.5,4,Solar,98.88,0
+RW-0410,Rubavu,2G,VendorA,10/12/2016,1746.0,17.5,-72.9,31.4,6,Solar,98.13,0
+RW-0102,Nyarugenge,2G,VendorA,11/11/2013,2094.0,29.4,-64.5,32.2,1,Solar,99.4,0
+RW-0522,Gasabo,2G,VendorB,10/08/2014,2186.0,21.9,,29.0,3,Battery,99.08,0
+RW-0205,Gasabo,4G,VendorB,21/01/2013,4831.0,4707.1,-77.3,26.8,3,Generator,98.97,0
+RW-0296,Rubavu,2G,VendorB,31/07/2013,898.0,9.0,-76.5,26.0,1,Solar,99.48,0
+RW-0177,Rusizi,4G,VendorC,02/08/2022,823.0,602.9,-87.2,25.7,4,Generator,98.74,0
+RW-0324,Rubavu,3G,VendorA,22/12/2019,1387.0,644.3,,26.5,4,Generator,97.28,1
+RW-0018,Nyarugenge,2G,VendorA,15/06/2017,5691.0,56.9,-70.9,27.5,1,Solar,99.64,0
+RW-0011,Kicukiro,3G,VendorB,11/05/2022,3063.0,1604.7,-77.1,31.3,0,Solar,99.7,0
+RW-0328,Rubavu,3G,VendorB,18/03/2023,726.0,355.1,,28.4,2,Battery,99.07,0
+RW-0021,Musanze,3G,VendorB,31/03/2020,627.0,314.1,-80.4,28.9°C,5,Battery,96.56,1
+RW-0305,Gasabo,4G,VendorA,06/02/2016,,2156.4,-78.2,32.2,3,Battery,97.35,1
+RW-0368,Nyagatare,4G,VendorB,23/01/2019,1407.0,1439.3,-91.8,28.8,3,Generator,97.16,1
+RW-0264,Rubavu,2G,VendorB,21/02/2013,528.0,5.3,-93.6,23.8,1,,98.68,0
+RW-0092,Rusizi,2G,VendorA,28/02/2022,803.0,8.0,-97.4,23.5,4,Solar,98.88,0
+RW-0509,Nyarugenge,3G,VendorB,15/08/2021,6473.0,2484.7,-82.4,33.7,0,Generator,99.63,0
+RW-0352,Kicukiro,2G,VendorA,19/11/2015,3289.0,631.6,-71.0,31.9,2,Solar,99.16,0
+RW-0137,Huye,4G,VendorC,02/07/2025,1494.0,1494.2,-82.0,33.8,1,No backup,97.87,1
+RW-0200,Gasabo,4G,VendorA,19/04/2024,2997.0,2414.0,-72.9,35.6,2,Battery,99.15,0
+RW-0596,Huye,4G,VendorB,03/12/2019,783.0,722.2,-92.2,16.8,4,Battery,98.72,0
+RW-0070,Rubavu,2G,VendorC,07/11/2011,328.0,12.2,-89.3,32.5,2,Generator,98.75,0
+RW-0224,Nyarugenge,2G,VendorB,05/08/2012,1874.0,359.3,-74.6,32.0,1,Battery,99.5,0
+RW-0474,Musanze,3G,VendorB,10/09/2014,958.0,421.6,-92.7,21.0,1,Generator,99.43,0
+RW-0556,Rusizi,2G,VendorA,12/02/2012,833.0,10.1,-87.9,23.8,1,No backup,99.43,0
+RW-0386,Musanze,4G,VendorA,08/05/2017,1795.0,1700.4,-82.6,24.9,7,,98.13,0
+RW-0523,Nyarugenge,3G,VendorB,10/02/2023,4416.0,1917.3,-79.2,,1,No backup,99.03,0
+RW-0477,Musanze,2G,VendorB,20/01/2020,1062.0,77.7,-103.2,32.3,1,Solar,99.55,0
+RW-0416,Rubavu,3G,VendorB,23/11/2016,401.0,116.0,-98.3,,3,No backup,97.14,1
+RW-0464,Rubavu,2G,VendorB,25/07/2014,509.0,5.1,-83.8,25.0,3,Battery,96.59,1
+RW-0370,Musanze,2G,VendorA,26/02/2016,1103.0,11.0,-90.1,27.0,5,Solar,98.45,0
+RW-0390,Gasabo,2G,VendorA,18/06/2015,3988.0,69.0,-71.6,28.2,0,Solar,99.43,0
+RW-0183,Rubavu,3G,VendorA,08/12/2024,1528.0,638.9,-82.2,22.4,3,No backup,98.93,0
+RW-0592,Nyarugenge,4G,VendorC,12/06/2019,2110.0,1781.8,-67.1,,6,Generator,96.77,1
+RW-0383,Kicukiro,2G,VendorA,23/10/2019,2452.0,,-69.1,31.9,1,No backup,99.46,0
+RW-0186,Kicukiro,4G,VendorA,03/04/2022,3085.0,2804.0,-74.6,32.9,1,Solar,98.11,1
+RW-0484,Musanze,4G,VendorB,03/09/2013,1274.0,1008.3,-91.2,29.7,2,Solar,97.58,1
+RW-0133,Rusizi,4G,VendorB,28/07/2025,2407.0,2099.5,-80.1,25.2,5,Battery,98.34,0
+RW-0424,Nyarugenge,3G,VendorA,25/10/2024,3027.0,1160.4,-74.1,21.4,1,Battery,99.64,0
+RW-0178,Rubavu,3G,VendorB,23/07/2017,909.0,286.4,-89.9,30.0,1,Generator,99.13,0
+RW-0428,Rusizi,4G,VendorB,02/09/2015,902.0,831.7,-91.6,26.8,1,Generator,98.88,0
+RW-0536,Nyagatare,3G,VendorA,09/04/2023,637.0,330.0,-88.4,33.2,2,,-3.0,0
+RW-0334,Gasabo,2G,VendorC,01/09/2016,2289.0,22.9,-74.5,34.3,2,,97.81,1
+RW-0235,Rusizi,3G,VendorA,22/05/2026,2222.0,1027.6,-86.1,28.6,0,Battery,99.77,0
+RW-0335,HUYE,4g,VendorA,03/04/2019,497.0,373.5,-89.8,22.0,4,Solar,98.88,0
+RW-0466,Kicukiro,3G,VendorB,12/08/2020,,,-68.2,29.8°C,2,Generator,99.4,0
+RW-0020,Musanze,4G,VendorA,14/04/2020,479.0,421.2,-83.4,31.3,1,Battery,99.52,0
+RW-0593,Rusizi,gsm,VendorA,25/05/2023,,,-85.8,33.0,3,No backup,98.9,0
+RW-0049,Huye,2G,VendorC,04/02/2026,1468.0,99.6,-93.4,,5,Generator,96.65,1
+RW-0583,Rubavu,3G,VendorA,11/02/2019,1914.0,702.3,-98.3,29.7,3,Battery,99.11,0
+RW-0579,Nyarugenge,4G,VendorB,11/08/2017,1016.0,902.4,-78.6,24.6,0,Battery,99.03,0
+RW-0482,Gasabo,4G,VendorA,07/07/2024,2624.0,2186.4,-65.6,26.1,2,Generator,98.89,0
+RW-0322,Kicukiro,4G,VendorA,13/08/2020,3027.0,2565.6,-68.3,34.9,1,Generator,99.54,0
+RW-0537,Nyagatare,2G,VendorA,15/07/2016,411.0,23.2,-82.8,30.2,3,Solar,98.86,0
+RW-0117,Musanze,4G,VendorC,21/12/2014,1595.0,1630.3,-86.4,25.8,5,Generator,98.27,0
+RW-0149,Gasabo,LTE,VendorA,18/03/2023,3783.0,,-73.7,31.6,0,Battery,99.62,0
+RW-0236,Musanze,4G,VendorC,31/05/2024,1555.0,1639.0,-86.8,21.8,4,Solar,98.55,0
+RW-0432,Kicukiro,4G,VendorC,20/05/2012,1752.0,1671.9,-72.0,33.0,0,Generator,98.16,1
+RW-0286,Nyarugenge,4G,VendorA,15/01/2017,1404.0,1175.3,-82.9,28.9,2,Solar,99.22,0
+RW-0135,Musanze,4G,VendorA,03/06/2017,546.0,493.8,-87.5,32.5,5,Battery,96.84,1
+RW-0543,Gasabo,3G,VendorA,04/08/2015,2914.0,1347.3,-69.9,29.2,1,Battery,98.8,0
+RW-0247,Rubavu,2G,VendorB,09/09/2025,654.0,41.4,-90.7,29.4,2,Generator,99.2,0
+RW-0579,Nyarugenge,4G,VendorB,11/08/2017,1016.0,902.4,-78.6,24.6,0,Battery,99.03,0
+RW-0112,Gasabo,4g,VendorA,22/01/2025,5351.0,4723.2,-74.0,29.3,0,Generator,99.59,0
+RW-0202,Huye,2G,VendorA,11/03/2018,757.0,7.6,-84.4,27.0,3,Generator,99.0,0
+RW-0462,Kicukiro,4g,VendorA,29/06/2013,1032.0,870.8,-78.6,29.7,1,,97.89,1
+RW-0038,Nyarugenge,3G,VendorB,08/11/2017,7020.0,2670.5,-62.7,26.0,2,Battery,97.81,1
+RW-0367,Nyagatare,4G,VendorA,09/12/2017,845.0,825.5,-96.5,23.3,2,No backup,96.67,1
+RW-0119,Rusizi,3G,VendorB,25/05/2025,595.0,152.7,-83.3,27.6,3,Battery,99.11,0
+RW-0278,Musanze,4G,VendorA,06/02/2025,1866.0,1772.8,-97.8,20.1,5,No backup,97.0,1
+RW-0234,Kicukiro,4g,VendorB,09/06/2016,1593.0,1415.7,-83.0,27.8,2,Battery,97.88,1
+RW-0463,Nyarugenge,4G,VendorA,11/01/2023,3777.0,3784.8,-68.0,37.3,1,No backup,98.11,1
+RW-0024,Kicukiro,2G,,14/10/2019,5241.0,677.8,-71.5,24.2,1,Battery,99.03,0
+RW-0259,Huye,4G,VendorA,19/12/2022,,1229.2,-90.1,30.8,5,Generator,96.1,1
+RW-0310,Gasabo,4G,VendorA,24/02/2023,1775.0,1341.3,-78.4,33.6,1,Generator,97.75,1
+RW-0091,Kicukiro,LTE,VendorC,09/08/2020,2214.0,2261.1,-69.3,25.8,1,Generator,99.4,0
+RW-0333,Musanze,2G,VendorC,03/12/2024,1200.0,158.7,-94.4,33.6,1,Solar,99.23,0
+RW-0365,Nyagatare,4g,VendorA,31/12/2012,,1151.1,-88.4,23.7,3,Generator,97.48,1
+RW-0029,Kicukiro,2G,VendorA,11/02/2016,1065.0,10.6,-74.9,25.7,1,Generator,99.55,0
+RW-0378,Musanze,4G,VendorB,22/12/2025,436.0,400.0,-89.4,24.3,1,Battery,99.56,0
+RW-0419,Nyarugenge,3G,VendorA,26/12/2023,1431.0,591.4,-60.9,34.1,1,Generator,98.03,1
+RW-0036,Kicukiro,4G,VendorA,09/07/2018,2193.0,1986.3,-68.1,32.7,4,Battery,97.18,1
+RW-0578,Gasabo,4G,VendorC,10/12/2012,4849.0,4143.1,-69.5,33.0°C,0,Battery,98.3,1
+RW-0208,Nyarugenge,3G,VendorB,27/12/2024,1955.0,790.5,-78.2,31.7,0,No backup,99.47,0
+RW-0551,Kicukiro ,3G,VendorA,30/05/2018,2091.0,810.8,-76.0,31.7,2,Battery,98.72,0
+RW-0179,Musanze,4G,VendorC,20/04/2018,1085.0,1018.4,-89.2,34.8°C,4,Solar,97.38,1
+RW-0082,Musanze,2G,VendorB,10/11/2022,900.0,47.6,-75.0,27.3,1,No backup,99.57,0
+RW-0420,Musanze,3G,VendorB,21/12/2019,1683.0,,-79.8,36.3,3,Generator,98.76,0
+RW-0058,Rusizi,4g,VendorA,12/12/2019,721.0,658.3,-96.3,32.3,0,Battery,99.86,0
+RW-0557,Rubavu,3G,VendorC,30/09/2014,2997.0,1093.9,-92.3,27.6°C,2,Solar,97.79,1
+RW-0122,Musanze,4G,VendorC,01/11/2024,453.0,391.7,-88.1,32.2,0,No backup,97.95,1
+RW-0027,Rusizi,2G,VendorA,08/10/2018,1930.0,86.9,-92.3,24.9,1,Generator,99.57,0
+RW-0243,Gasabo,2G,VendorA,23/12/2016,2871.0,444.8,-74.8,27.8,0,Battery,99.85,0
+RW-0397,Nyarugenge,4G,,24/01/2016,2910.0,2621.4,-75.1,32.1,1,Generator,99.51,0
+RW-0504,Rubavu,2G,VendorB,23/08/2015,568.0,37.6,-91.5,26.5,3,,98.48,0
+RW-0527,Rusizi,4G,VendorB,27/03/2016,1259.0,1125.3,-80.0,32.3,1,No backup,99.59,0
+RW-0005,Musanze,2G,VendorC,28/11/2016,630.0,33.1,-91.5,30.7,2,Solar,99.34,0
+RW-0306,Nyagatare,4G,VendorA,02/04/2020,1505.0,1433.9,-91.2,24.1,1,Battery,99.12,0
+RW-0078,Nyarugenge,2G,VendorB,14/12/2014,1446.0,84.4,-72.2,25.5,1,Battery,99.52,0
+RW-0218,Huye,2G,VendorC,17/01/2025,1723.0,17.2,-86.4,30.6°C,1,Generator,97.4,1
+RW-0284,Nyarugenge,4G,VendorA,07/03/2021,1526.0,1182.1,-75.5,,2,Generator,97.88,1
+RW-0136,Musanze,4G,VendorC,16/11/2011,679.0,599.7,,25.9,1,Generator,97.73,1
+RW-0319,Nyagatare,4G,VendorB,25/10/2011,1262.0,998.0,-92.5,30.8,2,Battery,99.39,0
+RW-0470,Gasabo,2G,VendorA,04/12/2019,3318.0,33.2,-79.2,28.8,0,Solar,99.87,0
+RW-0219,Rusizi,4G,VendorB,19/05/2022,659.0,665.6,-86.1,33.8,1,Generator,97.39,1
+RW-0336,Kicukiro,3G,VendorB,16/11/2021,1182.0,399.5,-63.0,28.6,0,No backup,99.72,0
+RW-0128,Nyagatare,2G,VendorB,04/11/2021,1761.0,198.1,-99.0,23.5,1,Battery,99.64,0
+RW-0054,Rusizi,4G,VendorB,27/06/2023,231.0,213.7,-89.3,28.2,3,Solar,98.64,0
+RW-0297,Kicukiro,2G,VendorA,23/01/2012,2402.0,24.0,-89.2,33.8,0,No backup,98.33,1
+RW-0156,Huye,3G,VendorA,20/04/2014,659.0,358.8,-78.7,23.3,7,Generator,96.4,1
+RW-0469,Nyarugenge,4G,VendorC,29/04/2026,2741.0,2419.8,-82.3,32.1,0,Battery,99.71,0
+RW-0472,Nyarugenge,3G,VendorA,17/10/2016,1880.0,855.9,-71.0,32.2,1,Solar,99.39,0
+RW-0436,Kicukiro,4G,,30/01/2021,3010.0,2457.7,-76.9,35.2,1,Battery,99.63,0
+RW-0401,Nyarugenge,4G,VendorC,20/11/2012,2118.0,,-81.7,34.7,1,Generator,99.26,0
+RW-0572,Kicukiro,4G,VendorA,14/07/2020,4072.0,3303.3,-65.7,32.5,1,Generator,99.28,0
+RW-0250,Musanze,3G,VendorB,19/12/2016,1356.0,354.3,-82.5,25.8,2,,97.05,1
+RW-0285,Nyarugenge,3G,VendorA,27/04/2015,1459.0,896.3,-77.0,31.0,2,Solar,97.86,1
+RW-0023,Rusizi,3G,VendorA,31/08/2021,1130.0,454.3,-97.5,24.4,2,Solar,99.39,0
+RW-0228,gasabo,4G,VendorC,22/05/2022,1514.0,1292.7,-75.6,31.9,2,Generator,97.56,1
+RW-0514,Nyagatare,4G,VendorA,19/12/2013,864.0,788.8,-92.0,,2,Solar,97.77,1
+RW-0404,Nyagatare,2G,VendorC,01/03/2020,558.0,5.6,-93.9,24.5,3,Battery,98.92,0
+RW-0003,Kicukiro,3G,VendorA,24/04/2019,2338.0,1102.1,-75.7,33.4,2,Solar,99.06,0
+RW-0446,Nyagatare,2G,VendorC,16/02/2019,762.0,50.4,-83.3,26.6,6,No backup,96.9,1
+RW-0037,Rusizi,3G,VendorB,09/05/2019,2417.0,1142.9,-93.2,35.0,5,Battery,98.65,0
+RW-0478,Nyagatare,4G,VendorB,05/03/2015,201.0,194.4,-92.1,21.7,2,Generator,99.12,0
+RW-0030,Huye,2G,VendorA,28/01/2023,112.0,9.4,-77.1,18.2,4,Solar,98.23,0
+RW-0409,Rusizi,3G,VendorB,13/06/2026,2713.0,839.0,-75.1,20.9,3,Generator,98.87,0
+RW-0331,Huye,3G,VendorA,15/03/2018,365.0,164.1,-89.2,25.5,0,Generator,99.85,0
+RW-0458,Musanze,3G,VendorB,15/02/2025,1164.0,415.4,-90.5,22.3,4,Generator,98.85,0
+RW-0006,Nyarugenge,4G,VendorC,14/12/2019,1222.0,1124.0,-84.7,28.0,1,Solar,97.52,1
+RW-0597,Rusizi,4G,VendorC,31/08/2015,1137.0,894.7,-87.1,25.7,1,Generator,97.4,1
+RW-0294,Musanze,4g,VendorA,20/12/2023,320.0,291.5,-93.8,24.8,3,Solar,99.15,0
+RW-0282,Nyarugenge,4G,VendorA,29/03/2016,4402.0,3227.6,-80.5,36.1,0,,98.35,1
+RW-0033,Nyagatare,4G,VendorB,17/08/2025,1293.0,1089.8,-87.9,28.0°C,2,Battery,99.28,0
+RW-0422,Rusizi,4G,VendorA,18/09/2017,3553.0,3198.8,-76.5,25.5,2,Solar,99.34,0
+RW-0519,Nyarugenge,3G,VendorA,09/02/2026,3039.0,1350.1,-89.9,27.0°C,1,Battery,99.6,0
+RW-0116,Rusizi,3G,VendorA,13/05/2016,602.0,221.0,-91.6,22.2,2,Solar,99.36,0
+RW-0460,Gasabo,2G,VendorA,24/05/2022,1035.0,30.5,-80.7,27.5,0,,99.79,0
+RW-0157,Rubavu,3G,VendorA,03/06/2022,986.0,318.7,-97.0,25.3,3,Solar,97.62,1
+RW-0520,Musanze,3G,VendorA,25/08/2019,1322.0,703.3,-90.4,23.3,3,Generator,98.95,0
+RW-0362,Nyarugenge,3g,VendorB,30/07/2019,5107.0,2006.2,-71.4,30.0,1,Solar,99.52,0
+RW-0513,Gasabo,2G,VendorA,25/11/2017,3101.0,31.0,-82.4,,0,Generator,99.47,0
+RW-0359,Nyagatare,4G,VendorA,23/04/2025,1140.0,1019.1,,26.8°C,3,Generator,98.78,0
+RW-0571,Rusizi,2G,VendorB,24/10/2013,222.0,7.1,-91.7,27.8,3,Battery,99.11,0
+RW-0099,Gasabo,4G,VendorC,08/09/2014,4434.0,3709.2,-64.6,29.8,1,Battery,97.88,1
+RW-0075,Rusizi,3G,VendorC,12/09/2018,569.0,207.2,-84.6,20.7,1,Generator,98.09,1
+RW-0260,Nyagatare,3G,VendorA,26/01/2013,757.0,356.3,-93.8,26.2,2,Generator,99.19,0
+RW-0298,Nyagatare,3G,VendorA,30/07/2014,1366.0,619.4,-96.8,26.0,1,Generator,99.18,0
+RW-0144,Nyagatare,3G,,09/10/2011,1031.0,527.2,-90.0,27.6,3,Battery,98.65,0
+RW-0503,Rusizi,3G,VendorA,04/11/2022,1248.0,668.5,-89.4,26.0°C,1,Generator,99.15,0
+RW-0471,Gasabo,4G,VendorB,26/02/2017,,3841.5,-75.3,31.0°C,1,Solar,99.47,0
+RW-0042,Kicukiro,3G,VendorA,25/03/2017,4026.0,1935.4,-75.9,26.3,0,Solar,99.71,0
+RW-0547,Nyarugenge,3G,VendorC,18/09/2018,4185.0,1699.7,-80.3,28.6,3,Generator,96.64,1
+RW-0011,Kicukiro,3G,VendorB,11/05/2022,3063.0,1604.7,-77.1,31.3,0,Solar,99.7,0
+RW-0180,Nyagatare,2G,VendorB,06/01/2026,2293.0,383.7,-83.4,24.5,4,Solar,98.54,0
+RW-0008,Nyarugenge,4G,VendorB,04/09/2018,2856.0,,-83.1,24.0,1,No backup,98.0,1
+RW-0209,Gasabo,3G,VendorB,15/07/2018,4619.0,1914.7,-74.3,35.7,2,Solar,99.27,0
+RW-0376,Nyagatare,4G,VendorA,25/06/2019,1311.0,1148.9,-79.9,27.6,7,Solar,96.1,1
+RW-0415,Gasabo,4G,VendorA,12/06/2018,4836.0,4128.3,-74.1,,2,Generator,97.14,1
+RW-0292,Rusizi,4g,VendorA,07/03/2016,1480.0,1354.1,-94.6,22.7,3,Generator,97.48,1
+RW-0050,Rubavu,3G,VendorB,25/11/2016,1548.0,520.2,-87.9,26.4,3,Solar,98.99,0
+RW-0449,Nyagatare,4G,VendorA,18/03/2016,1037.0,871.0,,25.6,1,Battery,99.52,0
+RW-0053,Gasabo,LTE,VendorA,26/02/2023,3300.0,,-92.8,37.7,0,Battery,99.31,0
+RW-0309,Nyarugenge,4G,VendorA,31/05/2020,,3429.9,-76.0,30.8,1,,97.78,1
+RW-0316,Nyarugenge,3G,VendorA,17/09/2015,582.0,284.5,-73.8,29.5,0,Battery,99.63,0
+RW-0489,Nyagatare,3G,VendorA,14/09/2024,1405.0,355.9,-96.0,28.9,6,No backup,96.66,1
+RW-0392,Huye,3G,VendorB,09/05/2025,1422.0,588.6,-94.6,22.3°C,3,Battery,98.64,0
+RW-0502,Nyagatare,4G,VendorA,25/04/2020,2709.0,2184.2,-93.1,25.8,0,Solar,99.22,0
+RW-0120,Rubavu,2G,VendorA,07/04/2014,740.0,20.5,-88.6,26.5,2,No backup,97.31,1
+RW-0553,Gasabo,4g,VendorA,08/05/2015,1845.0,1653.5,-86.5,33.9,1,Battery,99.27,0
+RW-0395,Nyagatare,4g,VendorA,29/12/2022,543.0,504.5,-88.0,32.2,3,Solar,98.9,0
+RW-0062,Musanze,4G,VendorB,20/01/2018,599.0,590.8,-88.4,24.6,7,No backup,96.62,1
+RW-0528,Nyagatare,4G,VendorA,31/07/2023,751.0,759.9,-89.9,29.0,3,Battery,97.6,1
+RW-0087,Kicukiro,4G,VendorB,13/09/2022,2359.0,2098.0,-58.7,32.5,4,Battery,98.76,0
+RW-0172,Huye,2G,VendorA,03/09/2023,1753.0,240.0,-84.3,27.6,5,Generator,98.11,0
+RW-0028,Kicukiro,4G,VendorC,15/10/2012,1696.0,1528.6,-77.5,26.8,2,Generator,97.78,1
+RW-0511,Musanze,3G,VendorA,11/03/2026,493.0,244.2,-82.8,29.0,5,Solar,98.59,0
+RW-0492,Rubavu,4G,VendorA,21/04/2026,1143.0,1104.4,-93.1,34.8,1,Generator,99.57,0
+RW-0253,Nyarugenge,3G,VendorB,18/02/2016,1691.0,,-84.2,26.0,2,No backup,99.13,0
+RW-0544,Rusizi,3G,VendorA,04/04/2014,214.0,62.1,-90.6,27.0,3,Battery,97.59,1
+RW-0132,Nyagatare,3G,VendorC,20/08/2018,1889.0,641.8,-90.3,28.1,2,Solar,97.76,1
+RW-0126,Huye,4G,VendorA,06/08/2016,997.0,915.6,-97.3,27.7,6,No backup,96.71,1
+RW-0010,HUYE,4G,,18/10/2023,,464.9,-94.0,,1,Generator,99.36,0
+RW-0079,Huye,3G,VendorC,21/03/2016,2085.0,996.0,-76.0,28.5,2,Battery,98.75,0
+RW-0485,Nyarugenge,4G,VendorB,30/06/2021,1421.0,1268.4,-88.4,30.4,1,Generator,99.0,0
+RW-0552,Musanze,3G,VendorC,18/11/2016,1077.0,,-85.0,25.8,4,Generator,98.67,0
+RW-0055,Rubavu,2G,VendorA,28/12/2014,1057.0,128.9,-90.9,26.2,4,Generator,97.28,1
+RW-0389,Kicukiro,2G,VendorA,22/04/2020,1582.0,378.1,,29.1,1,Generator,99.62,0
+RW-0353,Nyagatare,4G,VendorA,09/07/2021,345.0,353.3,-83.6,27.0,4,Generator,97.24,1
+RW-0488,Musanze,3g,VendorB,13/05/2025,,535.5,,16.7,4,Battery,98.73,0
+RW-0251,Rusizi,3g,VendorA,27/05/2018,776.0,340.6,,30.7,1,Solar,98.05,1
+RW-0444,Huye,3G,VendorA,04/07/2020,1289.0,406.5,-87.6,28.3°C,2,Battery,98.81,0
+RW-0166,Nyagatare,4G,VendorB,14/09/2022,1017.0,959.9,,31.7,3,Generator,97.76,0
+RW-0506,Rubavu,3G,VendorA,14/06/2025,1060.0,308.3,-87.6,23.4,8,Generator,97.88,0
+RW-0265,Rusizi,LTE,VendorA,26/03/2013,2308.0,2189.6,-94.2,28.8,4,Solar,97.09,1
+RW-0052,Nyarugenge,4G,VendorC,16/03/2012,1745.0,1532.6,-69.9,32.9,2,No backup,97.75,0
+RW-0108,Kicukiro ,4G,VendorB,12/08/2014,2408.0,2522.3,-73.7,21.3,1,No backup,99.29,0
+RW-0060,Rusizi,4G,VendorB,22/07/2012,2262.0,2243.1,-81.0,24.8,3,Solar,97.36,1
+RW-0479,Huye,4G,VendorC,13/01/2015,1129.0,1084.6,-98.9,21.5,4,Generator,98.3,0
+RW-0575,Gasabo,4G,VendorC,19/06/2017,3049.0,2507.9,,38.6,2,Generator,97.36,1
+RW-0500,Musanze,2G,VendorA,04/02/2021,787.0,46.3,-91.9,28.1,5,Generator,98.52,0
+RW-0182,Rusizi,gsm,VendorA,20/09/2018,422.0,38.7,-76.5,19.0,4,Generator,98.81,0
+RW-0082,Musanze,2G,VendorB,10/11/2022,900.0,47.6,-75.0,27.3,1,No backup,99.57,0
+RW-0467,Nyagatare,4G,VendorB,29/08/2019,994.0,914.2,-80.5,,3,Solar,99.07,0
+RW-0199,Kicukiro,4G,VendorA,13/01/2018,3292.0,2847.4,,,1,Generator,97.7,1
+RW-0595,Huye,2G,VendorB,09/03/2015,726.0,7.3,-80.9,29.9,4,Battery,97.38,1
+RW-0280,Rubavu,2G,VendorB,17/10/2025,612.0,63.7,-80.8,26.3,4,Generator,98.82,0
+RW-0332,gasabo,4G,VendorA,23/09/2022,2373.0,2131.8,-66.1,24.8,0,Generator,99.81,0
+RW-0567,Nyagatare,3G,VendorC,25/02/2015,484.0,134.6,-77.0,23.7°C,5,No backup,97.15,1
+RW-0191,Huye,3G,VendorA,28/12/2012,311.0,144.8,-103.1,27.7,0,Solar,99.47,0
+RW-0535,Rusizi,4G,VendorA,08/06/2024,,1518.8,-74.6,28.8,5,Solar,98.62,0
+RW-0223,Nyagatare,4G,VendorA,14/03/2023,1650.0,1588.7,-79.6,25.9,4,Battery,98.77,0
+RW-0115,Rubavu,4G,VendorA,17/08/2023,2247.0,1640.4,-73.1,31.5,6,Solar,96.69,1
+RW-0152,Rusizi,3G,VendorA,30/06/2019,787.0,294.5,-91.2,29.1,5,Battery,97.11,1
+RW-0461,Nyagatare,3G,VendorA,28/01/2023,485.0,162.7,-79.7,28.3,2,Battery,98.88,0
+RW-0188,Nyagatare,2G,VendorB,21/08/2025,526.0,47.0,-91.8,21.4,5,Battery,98.45,0
+RW-0074,Kicukiro,3G,VendorA,31/07/2014,2799.0,954.3,-76.6,39.2,1,Battery,98.01,1
+RW-0241,Nyagatare,4G,VendorA,16/03/2013,550.0,560.6,-91.2,30.3,3,Battery,97.16,1
+RW-0146,Musanze,4G,VendorC,09/05/2018,491.0,396.6,-92.3,30.3,7,Generator,96.16,1
+RW-0563,Rusizi,4G,VendorC,21/11/2015,,421.8,-91.9,30.2,2,No backup,97.73,1
+RW-0256,Nyagatare,3G,VendorC,24/03/2016,453.0,129.1,-95.0,24.4,1,Generator,99.33,0
+RW-0096,Musanze,2G,VendorA,16/12/2023,1072.0,10.7,-98.5,25.9,2,Generator,99.11,0
+RW-0372,Gasabo,4G,VendorC,13/12/2018,1776.0,1596.0,-69.5,42.7,1,Battery,99.47,0
+RW-0371,Huye,3G,VendorA,20/02/2017,1643.0,555.1,-81.4,30.1,4,Battery,97.29,1
+RW-0516,Kicukiro,3G,VendorB,12/06/2014,3976.0,1308.2,,23.9,0,Generator,99.03,0
+RW-0413,Rusizi,4G,VendorC,18/06/2017,1163.0,,-92.9,37.0,4,No backup,97.12,1
+RW-0494,gasabo,2G,VendorB,10/05/2019,1735.0,89.2,-80.1,33.6,1,Solar,99.2,0
+RW-0162,Gasabo,3G,VendorA,22/06/2024,1381.0,715.7,-67.2,31.9,1,Battery,99.08,0
+RW-0427,Kicukiro,4g,VendorA,27/01/2025,2749.0,2532.7,-80.5,24.0,2,Solar,98.89,0
+RW-0244,Kicukiro,3G,VendorB,21/02/2025,1211.0,614.0,-81.2,32.4,0,Generator,99.75,0
+RW-0417,Huye,4G,VendorA,01/07/2015,1932.0,1793.1,-81.6,22.8,2,Battery,98.98,0
+RW-0344,Rusizi,2G,VendorB,18/05/2024,1867.0,78.1,-74.4,30.5,7,Solar,97.5,0
+RW-0323,Nyagatare,4G,VendorA,09/04/2020,1194.0,1050.7,-89.0,36.1,2,Generator,99.26,0
+RW-0562,Rubavu,4G,VendorC,29/04/2018,1986.0,1813.2,-80.9,28.1,5,No backup,96.35,1
+RW-0031,Huye,4G,VendorC,25/10/2017,1215.0,1165.3,-89.4,26.3,3,Solar,97.56,1
+RW-0374,Nyarugenge,3G,VendorA,22/01/2013,3021.0,1213.0,-74.0,,3,Generator,99.06,0
+RW-0125,Nyagatare,2G,VendorC,28/03/2018,2433.0,98.9,-83.3,,3,Generator,97.22,1
+RW-0057,Rubavu,4G,VendorB,08/01/2016,912.0,833.1,,26.1,2,Solar,99.36,0
+RW-0487,Nyagatare,3g,VendorB,22/05/2013,982.0,390.8,-83.0,22.3,1,Battery,99.38,0
+RW-0510,Musanze,4g,VendorA,17/05/2014,1925.0,1650.0,-85.5,20.1,4,Solar,98.05,0
+RW-0423,gasabo,2G,VendorA,05/11/2018,1035.0,122.2,,30.3,2,No backup,99.33,0
+RW-0150,Nyagatare,4G,VendorA,01/11/2014,691.0,672.3,-89.5,21.0,1,Generator,99.52,0
+RW-0534,Rubavu,4G,,15/02/2017,1301.0,1196.1,-84.6,28.3,4,Battery,97.18,1
+RW-0184,Rusizi,2G,VendorB,25/04/2026,637.0,11.7,-88.0,27.1,5,No backup,98.14,0
+RW-0001,Nyagatare,2G,VendorA,06/03/2025,870.0,8.7,-86.2,25.5,4,Generator,98.7,0
+RW-0388,Nyarugenge,2G,VendorA,21/08/2013,794.0,,-71.3,35.2,2,Generator,97.76,1
+RW-0565,Rubavu,4G,VendorB,29/07/2022,813.0,706.8,-83.9,22.8,5,Battery,98.04,0
+RW-0127,Huye,3G,VendorA,05/11/2012,1126.0,463.7,-94.6,22.0,2,Battery,97.8,1
+RW-0295,Huye,4G,VendorB,16/06/2016,2516.0,2408.2,-91.4,30.6,5,Generator,96.23,1
+RW-0045,Rusizi,4G,VendorA,25/03/2025,1538.0,1223.2,,28.4,4,Battery,98.78,0
+RW-0314,Rusizi,3G,VendorA,11/02/2012,1095.0,581.2,-80.9,25.8,1,Generator,98.39,0
+RW-0347,Huye,3G,VendorC,21/07/2019,-30.0,32.3,-83.0,22.5,2,Battery,98.73,0
+RW-0110,Nyagatare,gsm,VendorA,16/07/2012,2337.0,89.6,-87.5,33.8,3,,96.8,1
+RW-0059,Musanze,4G,VendorB,02/09/2013,1006.0,,-89.8,26.9,3,Battery,98.36,0
+RW-0394,Rusizi,4g,,19/09/2026,711.0,748.8,-94.0,26.8,3,Battery,98.9,0
+RW-0457,Musanze,3G,VendorA,31/10/2012,1044.0,447.4,-92.6,29.1,1,Battery,99.41,0
+RW-0600,Nyarugenge,4G,VendorA,05/09/2014,2453.0,2205.9,-90.7,,4,Generator,98.78,0
+RW-0361,Rubavu,4G,VendorA,06/08/2025,381.0,,-88.1,31.2,5,Generator,98.47,0
+RW-0440,Gasabo,3G,VendorA,19/11/2021,,2110.8,-78.5,27.8,1,Battery,99.07,0
+RW-0175,Gasabo,4G,VendorA,21/07/2015,1657.0,,-70.8,37.4,0,Generator,99.87,0
+RW-0123,Gasabo,4G,VendorC,23/09/2019,3183.0,3129.6,-74.8,26.0,3,Generator,99.11,0
